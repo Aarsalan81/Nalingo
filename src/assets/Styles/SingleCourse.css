@@ -1,0 +1,9 @@
+.number-season::before {
+    position: absolute;
+    content: '';
+    left: 0;
+    right: 0;
+    top: -15px;
+    background-color: var(--tosca);
+    height: 1px;
+}

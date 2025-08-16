@@ -1,0 +1,38 @@
+:root {
+    --black: #232323;
+    --gray2: #D9D9D9;
+}
+
+.property{
+    display: none;
+}
+
+@media screen and (min-width:1024px) {
+    .property {
+        display: flex;
+        align-items: center;
+        gap: .5rem;
+    }
+
+    .property-img {
+        width: 56px;
+        height: 56px;
+        border-radius: 100%;
+        flex-shrink: 0;
+        background-color: var(--gray2);
+    }
+
+    .property-content {
+        color: var(--black);
+    }
+
+    .property-title {
+        font-weight: 700;
+        font-size: 20px;
+    }
+
+    .property-text {
+        font-weight: 500;
+        margin-top: .5rem;
+    }
+}

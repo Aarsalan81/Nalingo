@@ -1,0 +1,374 @@
+.language {
+    background-color: var(--tosca);
+    height: 41px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.courses-content {
+    background-color: var(--white);
+    min-width: 150px;
+    border-radius: 15px;
+    height: 161px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: .5rem;
+    color: var(--black);
+    box-shadow: 0px 2px 2px 2px var(--gray2);
+    cursor: pointer;
+}
+
+.course-content-img {
+    border-radius: 100%;
+    background-color: var(--gray2);
+    width: 3.5rem;
+    height: 3.5rem;
+}
+
+.content-info-title {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 28.6px;
+}
+
+.content-info-text {
+    position: relative;
+    font-weight: 500;
+    line-height: 22.88px;
+    margin-top: .4rem;
+}
+
+.content-info-text::after {
+    content: '';
+    position: absolute;
+    bottom: -7px;
+    right: 50%;
+    transform: translateX(50%);
+    width: 42px;
+    height: 2px;
+    background-color: var(--gray2);
+}
+
+.circle {
+    display: inline-block;
+    width: 17px;
+    height: 17px;
+    background-color: var(--gray2);
+    border-radius: 100%;
+}
+
+.teachers-title {
+    color: var(--black);
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 43px;
+    text-align: center;
+}
+
+.parent-course-img {}
+
+.course-img {
+    width: 100%;
+}
+
+.stars {}
+
+.teachers-title {}
+
+.teachers-contents {}
+
+.teachers-content {
+    display: flex;
+    align-items: flex-end;
+    gap: .5rem;
+}
+
+.teachers-content:nth-child(3),
+.teachers-content:nth-child(4) {
+    display: none;
+}
+
+.teacher-parent-picture {
+    position: relative;
+}
+
+/* .teacher-parent-picture::before {
+    content: '';
+    position: absolute;
+    bottom: 4px;
+    top: 4.3rem;
+    right: 0;
+    left: 0;
+    background-color: aqua;
+    z-index: -1;
+    border-radius: 15px;
+} */
+
+.teacher-parent-picture img {}
+
+.teacher-info {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    margin-top: 5px;
+    margin-right: .3rem;
+    margin-bottom: 1rem;
+}
+
+.teacher-number {
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 28.6px;
+}
+
+.teacher-description {
+    font-weight: 500;
+    line-height: 22.88px;
+}
+
+.coursesOfTeacher {
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 28.6px;
+    color: var(--tosca);
+}
+
+.flex-layout {
+    background-color: var(--white);
+    width: 110px;
+    border-radius: 15px;
+    padding: .6rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.grid-layout {
+    background-color: var(--white);
+    border-radius: 15px;
+    padding: .6rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.recent-courses-title {
+    color: var(--black);
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 43px;
+    text-align: center;
+}
+
+.course-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: 300;
+    margin-top: .5rem;
+    font-size: 10px;
+}
+
+.course-sesion,
+.course-time {
+    line-height: 22.88px;
+    display: flex;
+    align-items: center;
+    gap: 1px;
+}
+
+.course-sesion-img,
+.course-sesion-clock {
+    width: 20px;
+    height: 20px;
+}
+
+.course-description {
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 28.6px;
+    margin-top: .1rem;
+}
+
+.course-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    margin-top: .3rem;
+}
+
+.course-info-right {
+    display: none;
+    color: var(--tosca);
+    font-size: 1.25rem;
+    line-height: 28.6px;
+}
+
+.course-info-left {
+    width: 130px;
+    border-radius: 1.25rem;
+    height: 30px;
+    background-color: var(--tosca);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 22.88px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.courses-footer {
+    position: relative;
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: 700;
+    line-height: 22.88px;
+    color: var(--black);
+    margin-top: 2.5rem;
+}
+
+.courses-footer::before {
+    content: '';
+    position: absolute;
+    top: -8px;
+    right: 0;
+    background-color: var(--gray2);
+    width: 100%;
+    height: 1px;
+}
+
+.professor-name {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.parent-course-tacher-img {
+    width: 28px;
+    height: 28px;
+    border-radius: 100%;
+    overflow: hidden;
+}
+
+.ltr {
+    direction: ltr;
+
+}
+
+@media screen and (min-width:1024px) {
+    .language {
+        height: 50px;
+        width: 180px;
+    }
+
+    .courses-content {
+        background-color: var(--white);
+        border-radius: 15px;
+        width: 14.3rem;
+        height: 100px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: .5rem;
+        color: var(--black);
+        box-shadow: 0px 2px 2px 2px var(--gray2);
+        cursor: pointer;
+        text-align: start;
+    }
+
+    .content-info-text::after {
+        content: '';
+        position: absolute;
+        bottom: -7px;
+        right: 0;
+        width: 42px;
+        height: 2px;
+        background-color: var(--gray2);
+        transform: translateX(0);
+    }
+
+    .teachers-content {
+        display: block;
+    }
+
+    .teachers-content:nth-child(3),
+    .teachers-content:nth-child(4) {
+        display: block;
+    }
+
+    .teacher-parent-picture::before {
+        top: 5rem;
+    }
+
+    .teacher-info {
+        align-items: center;
+        margin-right: 0;
+        margin-bottom: 0;
+    }
+
+    .flex-layout,
+    .grid-layout {
+        width: 330px;
+    }
+
+    .course-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        margin-top: .5rem;
+        font-size: 10px;
+        font-size: 16px;
+    }
+
+    .course-sesion-img,
+    .course-sesion-clock {
+        width: 28px;
+        height: 28px;
+    }
+
+    .course-description {
+        font-weight: 700;
+        font-size: 1.25rem;
+        line-height: 28.6px;
+        margin-top: .7rem;
+    }
+
+    .course-info {
+        justify-content: space-between;
+    }
+
+    .course-info-right {
+        display: block;
+    }
+
+    .course-info-left {
+        width: 158px;
+        border-radius: 1.25rem;
+        height: 42px;
+        background-color: var(--tosca);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        line-height: 22.88px;
+        font-size: 16px;
+    }
+
+    .courses-footer {
+        display: flex;
+    }
+}
+
+@media screen and (min-width:400px) {
+
+    .flex-layout {
+        min-width: 150px;
+    }
+}
